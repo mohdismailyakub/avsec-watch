@@ -7914,7 +7914,7 @@
     },
     {
       "date": "2026-11-29",
-      "briefing": "Perkembangan keselamatan penerbangan global baru-baru ini menonjolkan ancaman berterusan daripada aktiviti dron tanpa kebenaran yang mengganggu operasi lapangan terbang dan serangan siber canggih yang menyasar infrastruktur penerbangan kritikal. Negara-negara juga mempertingkat langkah keselamatan terhadap ancaman dalaman dan bertindak balas terhadap konflik geopolitik yang memberi kesan kepada penerbangan awam.",
+      "briefing": "Perkembangan keselamatan penerbangan terkini didominasi oleh pencerobohan dron/UAS yang mengganggu operasi lapangan terbang di Asia-Pasifik dan oleh ancaman siber yang semakin meningkat terhadap rantaian bekalan penerbangan, disorot oleh lonjakan 600% dalam insiden ransomware. Perhatian pengawalseliaan beralih ke arah sistem pengurusan keselamatan maklumat mandatori dan tindakan kolektif terhadap ancaman siber.",
       "items": [
         {
           "title": "Cologne/Bonn Airport Menghentikan Penerbangan Akibat Penampakan Dron",
@@ -7985,6 +7985,6 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-29T00:02:48.485Z",
-  "lastProvider": "Gemini (2.5 Flash) (terjemahan)"
+  "generatedAt": "2026-11-29T09:00:49.823Z",
+  "lastProvider": "DeepSeek V4-Flash + Tavily (terjemahan)"
 }

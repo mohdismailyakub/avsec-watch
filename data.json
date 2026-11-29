@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:02:48.485Z",
+  "generatedAt": "2026-11-29T09:00:49.823Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -8414,7 +8414,7 @@
     },
     {
       "date": "2026-11-29",
-      "briefing": "Recent global aviation security developments highlight persistent threats from unauthorized drone activity disrupting airport operations and sophisticated cyberattacks targeting critical aviation infrastructure. Nations are also enhancing security measures against insider threats and responding to geopolitical conflicts impacting civil aviation.",
+      "briefing": "The most recent aviation security developments are dominated by drone/UAS incursions disrupting airport operations in Asia-Pacific and by escalating cyber threats against aviation supply chains, underscored by a 600% surge in ransomware incidents. Regulatory attention is shifting toward mandatory information security management systems and collective action against cyber threats.",
       "items": [
         {
           "title": "Cologne/Bonn Airport Halts Flights Due to Drone Sighting",
@@ -8485,5 +8485,5 @@
       ]
     }
   ],
-  "lastProvider": "Gemini (2.5 Flash)"
+  "lastProvider": "DeepSeek V4-Flash + Tavily"
 }
