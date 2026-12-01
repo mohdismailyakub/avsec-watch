@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:00:49.823Z",
+  "generatedAt": "2026-12-01T00:06:00.019Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -8483,6 +8483,11 @@
           "fullContent": "On 28 November 2026, twelve European aviation organizations issued a joint appeal urging the EU to increase public funding for the European Union Aviation Safety Agency's core safety and certification work and to grant EASA greater flexibility in recruiting specialist certification staff. The coalition spans airlines, airports, manufacturers, and maintenance providers, reflecting broad industry alignment on the issue. The groups argue that EASA's current budget and staffing model has not kept pace with a certification workload that has expanded in both volume and technical complexity, including novel aircraft designs, unmanned systems, and next-generation propulsion technologies. The organizations are calling for a funding increase in the forthcoming EU budget cycle and for regulatory changes to EASA's recruitment rules, which they contend are too rigid to attract and retain scarce engineering talent. The appeal comes as EASA manages a backlog of type certification and continued airworthiness tasks while implementing new mandates under the EU's revised aviation safety framework. While official EU and EASA responses were not immediately detailed in the source reporting, the request frames the issue as one of regulatory capacity rather than safety performance. For aviation security, the implications are indirect but significant: EASA's certification and oversight functions underpin the airworthiness and operational integrity of aircraft entering European airspace, and resource constraints can slow the approval of safety-critical systems and delay the adoption of updated security-related design standards. A capacity-constrained regulator may also struggle to keep pace with emerging risks in unmanned aviation and novel technologies, potentially widening gaps between certification timelines and the threat environment. The outcome of the funding debate will shape EASA's ability to sustain rigorous, timely oversight through the coming decade."
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "briefing": "The dominant AVSEC theme in late 2026 remains hostile unmanned aircraft activity at major airports, underscored by the August 2026 Leipzig/Halle explosive-drone incident and several U.S. airspace disruptions. These incidents are driving regulatory revision, including new ICAO Annex 17 standards that airlines and airports must implement.",
+      "items": []
     }
   ],
   "lastProvider": "DeepSeek V4-Flash + Tavily"
