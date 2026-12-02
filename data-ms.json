@@ -7988,8 +7988,13 @@
       "date": "2026-12-01",
       "briefing": "Tema AVSEC yang dominan pada akhir 2026 kekal sebagai aktiviti pesawat tanpa pemandu bermusuhan di lapangan terbang utama, seperti yang ditonjolkan oleh insiden dron meletup Leipzig/Halle pada Ogos 2026 dan beberapa gangguan ruang udara A.S. Insiden-insiden ini mendorong semakan kawal selia, termasuk piawaian ICAO Annex 17 baharu yang mesti dilaksanakan oleh syarikat penerbangan dan lapangan terbang.",
       "items": []
+    },
+    {
+      "date": "2026-12-02",
+      "briefing": "Tiada perkembangan AVSEC pecah berita tulen diterbitkan dalam tetingkap yang diperlukan (sejak 2026-12-01 17:00 MYT); perkembangan terkini yang paling signifikan kekal sebagai insiden UAS bermusuhan di lapangan terbang Eropah dan AS pada 2026. Penganalisis harus ambil perhatian tentang penumpuan yang semakin meningkat antara pencerobohan dron dan ancaman siber ransomware/rantaian bekalan terhadap penerbangan.",
+      "items": []
     }
   ],
-  "generatedAt": "2026-12-01T00:06:00.019Z",
+  "generatedAt": "2026-12-02T00:00:56.818Z",
   "lastProvider": "DeepSeek V4-Flash + Tavily (terjemahan)"
 }
