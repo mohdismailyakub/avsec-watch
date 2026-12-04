@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:01:36.719Z",
+  "generatedAt": "2026-12-04T09:00:54.384Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -8496,7 +8496,7 @@
     },
     {
       "date": "2026-12-04",
-      "briefing": "The dominant aviation security threat in late 2026 remains hostile unmanned aircraft activity, with drone incursions disrupting airport operations across the US and Europe and one explosive-laden drone penetrating a secured cargo area in Germany. Cyber and ransomware campaigns against aviation entities and evolving ICAO Annex 17 obligations continue to pressure regulators and operators globally.",
+      "briefing": "The dominant global AVSEC theme remains the surge in unauthorized drone activity disrupting airport operations across the US and Europe, compounded by escalating cyber and supply-chain threats. However, no search result carries a verifiable publication timestamp at or after the 2026-12-04 08:00 MYT cutoff, so all items below are older developments retained only for context and must be treated as already covered.",
       "items": [
         {
           "title": "Qilin Ransomware Breach Hits Tulsa International Airport",
