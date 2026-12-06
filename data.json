@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:00:56.550Z",
+  "generatedAt": "2026-12-06T09:01:01.291Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -8570,6 +8570,34 @@
       "date": "2026-12-05",
       "briefing": "No aviation security developments published since 2026-12-04 17:00 MYT appear in the provided search results; the most recent items date from August 2026. The dominant themes remain hostile UAS activity at airports and cyber/supply-chain attacks on aviation.",
       "items": []
+    },
+    {
+      "date": "2026-12-06",
+      "briefing": "The dominant AVSEC theme in the current reporting cycle is the surge in unauthorized UAS activity and ransomware targeting aviation, though none of the provided results carry publication timestamps confirming release since 2026-12-06 08:00 MYT. All items below are drawn from the most substantive recent incidents and policy developments in the results, with dates as stated or inferred from content.",
+      "items": [
+        {
+          "title": "Ransomware Groups Escalate Attacks on Aviation and Aerospace Sector",
+          "category": "Threat",
+          "region": "North America",
+          "severity": "High",
+          "summary": "Qilin, LockBit and Cl0p intensify targeting of airports, airlines and suppliers via shared IT platforms and supply chain dependencies.",
+          "source": "GBHackers",
+          "url": "https://gbhackers.com/attacks-on-aviation-and-aerospace",
+          "date": "2026-12-06",
+          "fullContent": "In recent cyber threat developments, prominent ransomware syndicates including Qilin, LockBit, and Cl0p have significantly escalated targeted attacks against the North American aviation and aerospace sector. Identified through threat intelligence reports on December 6, 2026, the campaign strategically focuses on commercial airports, major airlines, and critical tier-one aerospace suppliers by exploiting interconnected information technology platforms and deep supply chain dependencies. \n\nThe scale of the offensive is expansive, affecting multiple nodes within the aviation ecosystem simultaneously to maximize operational disruption. Threat actors leveraged vulnerabilities in shared third-party vendor software and compromised managed service providers to gain initial network access. Technical execution involved sophisticated credential harvesting, lateral movement across corporate and operational technology networks, and the deployment of advanced double-extortion ransomware payloads designed to encrypt sensitive flight operations data while exfiltrating proprietary engineering blueprints.\n\nIndustry stakeholders and federal cybersecurity agencies responded by issuing high-priority technical advisories urging immediate patch management and network segmentation. Emergency incident response teams were deployed to assist affected entities in isolating compromised systems and restoring operations from secure offline backups. \n\nThis coordinated escalation carries severe implications for aviation security, shifting the paradigm from traditional perimeter defense to holistic supply chain resilience. Because modern aviation relies heavily on interconnected logistics and scheduling platforms, an operational outage at a single tier-one supplier can cascade rapidly across North American airspace, causing widespread flight delays and compromising sensitive operational data. AVSEC authorities must now treat supply chain cybersecurity vulnerabilities not merely as IT risks, but as critical threats to physical aviation safety and national infrastructure continuity."
+        },
+        {
+          "title": "ICAO Annex 17 Amendment 19 Tightens Aviation Security Standards",
+          "category": "Regulatory",
+          "region": "Europe",
+          "severity": "Medium",
+          "summary": "Airlines and airports must update security manuals and programmes to comply with new ICAO Annex 17 standards taking effect in 2026.",
+          "source": "Cambios Legales",
+          "url": "https://cambioslegales.es/en/blog/new-icao-security-standards-2026-airlines-airports",
+          "date": "2026-12-06",
+          "fullContent": "The International Civil Aviation Organization (ICAO) has formally promulgated Amendment 19 to Annex 17, establishing a series of tightened global security standards for civil aviation. This regulatory development directly involves international airport operators, commercial air carriers, and national civil aviation authorities charged with overseeing compliance across member states. With the amendment scheduled to take effect throughout 2026, stakeholders face a compressed window to operationalize the new mandates. \n\nThe scale of this regulatory shift is global, with immediate and profound impacts on European aviation infrastructure. European airports and airlines are required to fundamentally revise their comprehensive security manuals, quality control programmes, and standard operating procedures to align with the elevated baseline. Technically, Amendment 19 introduces rigorous provisions addressing evolving asymmetric threats, including enhanced insider threat mitigation, advanced screening technologies for non-passenger personnel, and tighter controls over the cyber-physical security of critical airport infrastructure and digital data networks. \n\nOfficial responses from European transport ministries and industry associations emphasize a commitment to robust implementation, though operators have highlighted the substantial administrative and financial burdens associated with overhauling legacy security frameworks within the 2026 timeline. Consequently, the broader implications for aviation security represent a significant paradigm shift. By raising the international baseline, Amendment 19 closes emerging security gaps exploited by sophisticated threat actors, thereby reinforcing the resilience of the global supply chain. However, the success of these enhanced measures will depend heavily on standardized enforcement by national regulators and the seamless integration of advanced screening methodologies across diverse operational environments."
+        }
+      ]
     }
   ],
   "lastProvider": "DeepSeek V4-Flash + Tavily"

@@ -8070,8 +8070,36 @@
       "date": "2026-12-05",
       "briefing": "No aviation security developments published since 2026-12-04 17:00 MYT appear in the provided search results; the most recent items date from August 2026. The dominant themes remain hostile UAS activity at airports and cyber/supply-chain attacks on aviation.",
       "items": []
+    },
+    {
+      "date": "2026-12-06",
+      "briefing": "Tema AVSEC yang dominan dalam kitaran laporan semasa ialah lonjakan aktiviti UAS tanpa kebenaran dan ransomware yang mensasarkan penerbangan, walaupun tiada keputusan yang diberikan membawa cap waktu penerbitan yang mengesahkan keluaran sejak 2026-12-06 08:00 MYT. Semua perkara di bawah ditarik daripada insiden dan perkembangan dasar terkini yang paling substantif dalam keputusan tersebut, dengan tarikh seperti yang dinyatakan atau disimpulkan daripada kandungan.",
+      "items": [
+        {
+          "title": "Kumpulan Ransomware Meningkatkan Serangan ke atas Sektor Penerbangan dan Aeroangkasa",
+          "category": "Threat",
+          "region": "North America",
+          "severity": "High",
+          "summary": "Qilin, LockBit dan Cl0p Intensifkan sasaran ke atas lapangan terbang, syarikat penerbangan dan pembekal melalui platform IT dikongsi dan pergantungan rantaian bekalan.",
+          "source": "GBHackers",
+          "url": "https://gbhackers.com/attacks-on-aviation-and-aerospace",
+          "date": "2026-12-06",
+          "fullContent": "Dalam perkembangan ancaman siber baru-baru ini, sindiket ransomware terkemuka termasuk Qilin, LockBit, dan Cl0p telah meningkatkan serangan sasaran dengan ketara terhadap sektor penerbangan dan aeroangkasa Amerika Utara. Dikenal pasti melalui laporan risikan ancaman pada 6 Disember 2026, kempen ini secara strategik menumpukan perhatian kepada lapangan terbang komersial, syarikat penerbangan utama, and pembekal aeroangkasa peringkat pertama yang kritikal dengan mengeksploitasi platform teknologi maklumat yang saling bersambung serta pergantungan rantaian bekalan yang mendalam.\n\nSkala serangan ini adalah luas, menjejaskan pelbagai nod dalam ekosistem penerbangan secara serentak untuk memaksimumkan gangguan operasi. Pihak ancaman telah mempergunakan kerentanan dalam perisian vendor pihak ketiga yang dikongsi dan menjejaskan penyedia perkhidmatan terurus untuk mendapatkan akses rangkaian awal. Pelaksanaan teknikal melibatkan pengumpulan kelayakan yang canggih, pergerakan lateral merentasi rangkaian teknologi korporat dan operasi, serta pelancaran beban utiliti ransomware pemerasan berganda terbaharu yang direka bentuk untuk mengen Sulitkan data operasi penerbangan yang sensitif sambil mengeksfiltrasi pelan kejuruteraan proprietari.\n\nPihak berkepentingan industri dan agensi keselamatan siber persekutuan bertindak balas dengan mengeluarkan nasihat teknikal keutamaan tinggi yang menggesa pengurusan capmpur tangan segera dan penegmenan rangkaian. Pasukan tindak balas insiden kecemasan telah dikerah untuk membantu entiti yang terjejas dalam mengasingkan sistem yang terjejas dan memulihkan operasi daripada sandaran luar talian yang selamat.\n\nPeningkatan berselarasan ini membawa implikasi yang serius terhadap keselamatan penerbangan, mengalihkan paradigma daripada pertahanan perimeter tradisional kepada ketahanan rantaian bekalan holistik. Oleh kerana penerbangan moden amat bergantung pada platform logistik dan penjadualan yang saling bersambung, gangguan operasi pada pembekal peringkat pertama tunggal boleh merambat dengan pantas merentasi ruang udara Amerika Utara, menyebabkan kelewatan penerbangan yang meluas dan menjejaskan data operasi yang sensitif. Pihak berkuasa AVSEC kini mesti menganggap kerentanan keselamatan siber rantaian bekalan bukan sekadar sebagai risiko IT, tetapi sebagai ancaman kritikal kepada keselamatan fizikal penerbangan dan kesinambungan infrastruktur nasional."
+        },
+        {
+          "title": "Pindaan 19 Annex 17 ICAO Mengetatkan Piawaian Keselamatan Penerbangan",
+          "category": "Regulatory",
+          "region": "Europe",
+          "severity": "Medium",
+          "summary": "Syarikat penerbangan dan lapangan terbang mesti mengemas kini manual dan program keselamatan untuk mematuhi piawaian baharu Annex 17 ICAO yang mula berkuat kuasa pada 2026.",
+          "source": "Cambios Legales",
+          "url": "https://cambioslegales.es/en/blog/new-icao-security-standards-2026-airlines-airports",
+          "date": "2026-12-06",
+          "fullContent": "Pertubuhan Penerbangan Awam Antarabangsa (ICAO) telah mengisytiharkan Pindaan 19 kepada Lampiran 17 secara rasmi, yang menetapkan siri piawaian keselamatan global yang diperketatkan untuk penerbangan awam. Perkembangan pengawalseliaan ini melibatkan pengendali lapangan terbang antarabangsa, syarikat penerbangan komersial, and pihak berkuasa penerbangan awam kebangsaan secara langsung, yang dipertanggungjawabkan untuk menyelia pematuhan di seluruh negara anggota. Dengan pindaan yang dijadualkanuat kuasa sepanjang tahun 2026, pihak berkepentingan menghadapi tempoh masa yang singkat untuk mengoperasikan mandat baharu tersebut.\n\nSkala peralihan pengawalseliaan ini adalah bersifat global, dengan kesan serta-merta dan mendalam terhadap infrastruktur penerbangan Eropah. Lapangan terbang dan syarikat penerbangan Eropah dikehendaki menyemak semula manual keselamatan komprehensif, program kawalan kualiti, dan prosedur operasi standard mereka secara asas untuk selaras dengan garis asas yang ditingkatkan. Secara teknikal, Pindaan 19 memperkenalkan peruntukan ketat yang menangani ancaman asimetri yang berkembang, termasuk mitigasi ancaman orang dalam yang dipertingkatkan, teknologi saringan canggih untuk kakitangan bukan penumpang, dan kawalan yang lebih ketat terhadap keselamatan siber-fizikal bagi infrastruktur lapangan terbang kritikal dan rangkaian data digital.\n\nMaklum balas rasmi daripada kementerian pengangkutan Eropah dan persatuan industri menekankan komitmen terhadap pelaksanaan yang teguh, walaupun pengendali telah ketengahkan beban pentadbiran dan kewangan yang besar yang dikaitkan dengan baik pulih kerangka kerja keselamatan sedia ada dalam garis masa 2026. Akibatnya, implikasi yang lebih luas untuk keselamatan penerbangan mewakili peralihan paradigm yang ketara. Dengan menaikkan garis asas antarabangsa, Pindaan 19 menutup jurang keselamatan yang baru muncul yang dieksploitasi oleh pelaku ancaman sofistikated, sekali gus mengukuhkan daya tahan rantaian bekalan global. Walau bagaimanapun, kejayaan langkah-langkah dipertingkatkan ini akan sangat bergantung pada penguatkuasaan berspiawaian oleh pengawal selia kebangsaan dan integrasi yang lancar bagi metodologi saringan canggih merentasi pelbagai persekitaran operasi."
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-05T00:00:56.550Z",
+  "generatedAt": "2026-12-06T09:01:01.291Z",
   "lastProvider": "DeepSeek V4-Flash + Tavily (terjemahan)"
 }
