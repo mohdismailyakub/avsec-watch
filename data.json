@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:00:55.161Z",
+  "generatedAt": "2026-12-09T00:00:54.043Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -8607,6 +8607,11 @@
     {
       "date": "2026-12-08",
       "briefing": "No aviation security developments published within the required window of 2026-12-08 08:00 MYT onward were found in the provided results; all returned stories date from earlier in 2026 and are therefore considered already covered. The dominant themes in the available material are hostile UAS activity at airports and cyber/supply-chain attacks on aviation systems.",
+      "items": []
+    },
+    {
+      "date": "2026-12-09",
+      "briefing": "Aviation security remains under sustained pressure from low-cost drone incursions and supply-chain cyber vulnerabilities, with multiple airport disruptions reported across Europe and North America in 2026. Regulatory attention is simultaneously tightening through ICAO Annex 17 Amendment 19 and national directives on crew fitness-for-duty.",
       "items": []
     }
   ],
