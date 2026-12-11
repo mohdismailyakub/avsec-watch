@@ -8185,8 +8185,13 @@
           "fullContent": "Pada 10 Disember 2026, satu insiden ransomware yang menyasarkan Collins Aerospace, pembekal utama sistem avionik dan lapangan terbang, melumpuhkan platform MUSE miliknya—perisian tengah yang digunakan oleh banyak syarikat penerbangan Eropah untuk menghubungkan sistem daftar masuk dan menaiki pesawat kepada sistem kawalan berlepas syarikat penerbangan (DCS). Serangan itu mengganggu pemprosesan penumpang di beberapa syarikat penerbangan di seluruh Eropah, memaksa daftar masuk manual, barisan panjang, dan pembatalan penerbangan semasa tempoh perjalanan musim sejuk yang sibuk. MUSE bertindak sebagai jambatan antara IT syarikat penerbangan dan infrastruktur penggunaan bersama lapangan terbang, jadi gangguan perkhidmatannya mempunyai kesan berantai: ejen tidak dapat mendapatkan semula tempahan atau mengeluarkan pas menaiki pesawat secara elektronik, dan pengesuaian bagasi menjadi perlahan dengan ketara. Skala impaknya adalah besar, dengan ribuan penumpang terjejas di beberapa negara, walaupun angka tepat masih dipertikaikan. Secara teknikal, insiden itu mempunyai ciri-ciri pencerobohan ransomware yang disasarkan—berkemungkinan mengeksploitasi perkhidmatan akses jauh yang terdedah atau kompromi kelayakan—diikuti dengan penyulitan pelayan bahagian belakang; pemulihan memerlukan pemulihan daripada sandaran dan membina semula kepercayaan dalam persekitaran yang terjejas.\n\nCollins Aerospace mengakui insiden itu, mengaktifkan pasukan tindak balas insidennya, dan bekerjasama dengan pihak forensik pihak ketiga dan agensi penguatkuasaan undang-undang; pengawal selia Eropah dan syarikat penerbangan yang terjejas mengeluarkan nasihat, manakala beberapa syarikat penerbangan beralih sementara kepada pembekal DCS alternatif. Peristiwa ini menekankan risiko rantaian bekalan sistemik dalam penerbangan: kompromi seorang pembekal tunggal boleh menghentikan operasi di beberapa negeri, menekankan keperluan untuk jaminan keselamatan pembekal yang lebih ketat, segmentasi rangkaian, prosedur kontingensi luar talian, dan tindak balas insiden rentas sempadan yang diselaraskan di bawah rangka kerja seperti NIS2 dan ICAO Annex 17. Ia juga mengukuhkan bahawa keselamatan siber kini merupakan komponen teras keselamatan penerbangan, bukan kebimbangan IT sampingan."
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "briefing": "Pencerobohan dron dan pemerasan siber menguasai landskap keselamatan penerbangan menjelang penutupan tahun 2026, dengan lapangan terbang di seluruh dunia melaporkan gangguan UAS berulang dan ransomware mensasarkan platform IT bersama. Pengawal selia terus memperketatkan piawaian, termasuk Pindaan 19 Lampiran 17 ICAO dan peraturan barangan berbahaya baharu mengenai bateri litium.",
+      "items": []
     }
   ],
-  "generatedAt": "2026-12-10T09:00:53.481Z",
+  "generatedAt": "2026-12-11T00:01:01.685Z",
   "lastProvider": "DeepSeek V4-Flash + Tavily (terjemahan)"
 }

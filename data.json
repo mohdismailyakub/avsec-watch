@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:00:53.481Z",
+  "generatedAt": "2026-12-11T00:01:01.685Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -8685,6 +8685,11 @@
           "fullContent": "On 10 December 2026, a ransomware incident targeting Collins Aerospace, a major avionics and airport systems supplier, crippled its MUSE platform—the middleware used by numerous European airlines to connect check-in and boarding systems to airline departure control systems (DCS). The attack disrupted passenger processing at multiple carriers across Europe, forcing manual check-in, long queues, and flight cancellations during the busy winter travel period. MUSE acts as a bridge between airline IT and airport common-use infrastructure, so its outage had cascading effects: agents could not retrieve bookings or issue boarding passes electronically, and baggage reconciliation slowed significantly. The scale of impact was substantial, with thousands of passengers affected across several countries, though exact figures remain disputed. Technically, the incident bears the hallmarks of a targeted ransomware intrusion—likely exploiting exposed remote-access services or credential compromise—followed by encryption of backend servers; recovery required restoring from backups and rebuilding trust in the affected environment.\n\nCollins Aerospace acknowledged the incident, activated its incident response team, and worked with third-party forensics and law-enforcement agencies; European regulators and impacted airlines issued advisories, while some carriers temporarily switched to alternative DCS providers. This event underscores the systemic supply-chain risk in aviation: a single vendor's compromise can ground operations across multiple states, highlighting the need for stricter vendor security assurance, network segmentation, offline contingency procedures, and coordinated cross-border incident response under frameworks like NIS2 and ICAO Annex 17. It also reinforces that cybersecurity is now a core component of aviation security, not a peripheral IT concern."
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "briefing": "Drone incursions and cyber extortion dominate the aviation security landscape as 2026 closes, with airports worldwide reporting repeated UAS disruptions and ransomware targeting shared IT platforms. Regulators continue tightening standards, including ICAO Annex 17 Amendment 19 and new dangerous goods rules on lithium batteries.",
+      "items": []
     }
   ],
   "lastProvider": "DeepSeek V4-Flash + Tavily"
