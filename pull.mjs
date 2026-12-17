@@ -105,8 +105,9 @@ function parseJSON(text) {
   const a = t.indexOf("{"), b = t.lastIndexOf("}");
   if (a === -1 || b === -1) throw new Error("no JSON object found");
   const obj = JSON.parse(t.slice(a, b + 1));
-  if (!obj.items || !Array.isArray(obj.items) || obj.items.length === 0)
-    throw new Error("no items in JSON");
+  if (!obj.items || !Array.isArray(obj.items))
+    throw new Error("no items array in JSON");
+  // items: [] = jawapan sah "tiada berita segar" — bukan ralat. Jangan lompat ke provider lain.
   return obj;
 }
 
@@ -118,6 +119,15 @@ const normTitle = (t) => (t || "")
   .replace(/\s+/g, " ")          // ringkaskan ruang
   .trim();
 const keyOf = (it) => normTitle(it.title);
+// URL stabil (bukan redirect Gemini) → kunci kedua. Tajuk yang AI tulis semula tak lepas lagi.
+const urlKey = (it) => {
+  const u = (it && it.url) || "";
+  if (!u || /grounding-api-redirect|vertexaisearch/.test(u)) return "";
+  return u.toLowerCase().replace(/^https?:\/\/(www\.)?/, "").replace(/[?#].*$/, "").replace(/\/(amp\/?)?$/, "");
+};
+const isSeen = (seen, it) => seen.has(keyOf(it)) || (urlKey(it) && seen.has("url:" + urlKey(it)));
+// Tarikh mesti YYYY-MM-DD sebenar. "recent", kosong, atau tarikh masa depan = ditolak.
+const validDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || "");
 
 // Gabung (bukan ganti) entry hari yang sama — supaya run petang tak wipe out
 // items yang run pagi dah simpan untuk tarikh yang sama. Dedup ikut tajuk.
@@ -209,6 +219,7 @@ async function pullViaDeepSeekTavily() {
     "airport cyber attack ransomware aviation supply chain 2026",
     "ICAO EASA TSA CAAM aviation security regulation directive 2026"
   ];
+  const { cutoffDate: tavilyStart } = getCutoffWindow();
   const allResults = [];
   for (const query of queries) {
     console.log("Tavily search: " + query.slice(0, 50) + "...");
@@ -223,22 +234,30 @@ async function pullViaDeepSeekTavily() {
           query,
           search_depth: "basic",
           max_results: 5,
-          days: 2
+          topic: "news",                 // pulangkan published_date
+          start_date: tavilyStart,       // hanya berita sejak cutoff run ni
+          filter_by_published_date: true // buang hasil tanpa tarikh
         })
       });
       if (!r.ok) { console.log("Tavily query failed: " + r.status); continue; }
       const data = await r.json();
-      allResults.push(...(data.results || []));
+      allResults.push(...(data.results || []).filter((x) => {
+        const pd = (x.published_date || "").slice(0, 10);
+        return validDate(pd) && pd >= tavilyStart;
+      }));
     } catch (e) { console.log("Tavily error: " + e.message); }
   }
-  if (allResults.length === 0) throw new Error("Tavily returned no results");
+  if (allResults.length === 0) {
+    console.log("Tavily: tiada hasil segar sejak " + tavilyStart + " — tiada berita baru run ni");
+    return { briefing: "", items: [] };
+  }
   console.log("Tavily: " + allResults.length + " results collected");
 
   // Step 2: Format search results as context for DeepSeek
   const context = allResults.slice(0, 12).map((r, i) =>
     "[" + (i + 1) + "] " + (r.title || "") +
     "\nSource: " + (r.url || "") +
-    "\nDate: " + (r.published_date || "recent") +
+    "\nDate: " + String(r.published_date).slice(0, 10) +
     "\nContent: " + ((r.content || "").slice(0, 400))
   ).join("\n\n");
 
@@ -538,6 +557,7 @@ async function main() {
   const existingTitles = [];
   store.days.forEach((d) => (d.items || []).forEach((it) => {
     seen.add(keyOf(it));
+    if (urlKey(it)) seen.add("url:" + urlKey(it));
     if (it.title) existingTitles.push(it.title);
   }));
   // Kemaskini PROMPT untuk elak ulang berita lama (tetingkap 24 jam)
@@ -586,14 +606,20 @@ async function main() {
   // walaupun AI dah diarah dalam prompt — ni jaga-jaga AI overshoot/salah tarikh.
   const { cutoffDate } = getCutoffWindow();
   const beforeFilter = items.length;
-  items = items.filter((it) => !it.date || it.date >= cutoffDate);
+  items = items.filter((it) => validDate(it.date) && it.date >= cutoffDate && it.date <= today);
   if (items.length < beforeFilter) {
     console.log("Tapis tarikh: buang " + (beforeFilter - items.length) + " item bertarikh sebelum " + cutoffDate);
   }
   console.log(items.length + " item selepas tapis tarikh (cutoff: " + cutoffDate + ")");
 
   // which are genuinely new?
-  const newItems = items.filter((it) => !seen.has(keyOf(it)));
+  // Hanya item yang belum pernah ada (tajuk ATAU URL) diteruskan — arkib, board, email.
+  items = items.filter((it) => !isSeen(seen, it));
+  const newItems = items;
+  if (newItems.length === 0) {
+    console.log("Tiada berita baru (selepas semak tajuk + URL) — data.json, board & email tak diubah.");
+    return;
+  }
 
   // update store (gabung dengan entry hari ni yang sedia ada, keep last 366, stamp)
   store.days = mergeDayEntry(store.days, today, parsed.briefing || "", items);
@@ -658,7 +684,7 @@ async function main() {
       const newByCatMS = {};
       CATS_B.forEach((c) => { newByCatMS[c] = []; });
       newMsItems.forEach((it) => { if (newByCatMS[it.category]) newByCatMS[it.category].push(it); });
-      const latestDateMS = (arr) => (!arr||!arr.length) ? "" : arr.reduce((m,it)=>(it.date&&it.date>m?it.date:m),"");
+      const latestDateMS = (arr) => (!arr||!arr.length) ? "" : arr.reduce((m,it)=>(validDate(it.date)&&it.date>m?it.date:m),"");
       CATS_B.forEach((c) => {
         if (newByCatMS[c].length === 0) return;
         const existLatest = latestDateMS(boardMS.categories[c]);
@@ -687,7 +713,8 @@ async function main() {
   // Tarikh terkini dalam slot kategori sedia ada (untuk perbandingan)
   function latestDateInSlot(slotItems) {
     if (!slotItems || !slotItems.length) return "";
-    return slotItems.reduce((max, it) => (it.date && it.date > max ? it.date : max), "");
+    // Abaikan tarikh bukan ISO (cth "recent") supaya slot yang tersekat boleh diganti
+    return slotItems.reduce((max, it) => (validDate(it.date) && it.date > max ? it.date : max), "");
   }
 
   function updateBoard(boardFile, allItems, briefingText) {
