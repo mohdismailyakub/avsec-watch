@@ -128,6 +128,16 @@ const urlKey = (it) => {
 const isSeen = (seen, it) => seen.has(keyOf(it)) || (urlKey(it) && seen.has("url:" + urlKey(it)));
 // Tarikh mesti YYYY-MM-DD sebenar. "recent", kosong, atau tarikh masa depan = ditolak.
 const validDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || "");
+// Tavily pulangkan published_date format RFC 2822 (cth "Tue, 11 Mar 2025 17:00:00 GMT"),
+// bukan ISO. Tukar ke YYYY-MM-DD ikut waktu Kuching; "" kalau tak boleh dibaca.
+const toISODate = (raw) => {
+  if (!raw) return "";
+  const s = String(raw).trim();
+  if (validDate(s.slice(0, 10)) && /^\d{4}-/.test(s)) return s.slice(0, 10);
+  const t = new Date(s);
+  if (isNaN(t.getTime())) return "";
+  return t.toLocaleDateString("en-CA", { timeZone: "Asia/Kuching" });
+};
 
 // Gabung (bukan ganti) entry hari yang sama — supaya run petang tak wipe out
 // items yang run pagi dah simpan untuk tarikh yang sama. Dedup ikut tajuk.
@@ -241,10 +251,12 @@ async function pullViaDeepSeekTavily() {
       });
       if (!r.ok) { console.log("Tavily query failed: " + r.status); continue; }
       const data = await r.json();
-      allResults.push(...(data.results || []).filter((x) => {
-        const pd = (x.published_date || "").slice(0, 10);
-        return validDate(pd) && pd >= tavilyStart;
-      }));
+      const raw = data.results || [];
+      const fresh = raw
+        .map((x) => ({ ...x, published_date: toISODate(x.published_date) }))
+        .filter((x) => validDate(x.published_date) && x.published_date >= tavilyStart);
+      console.log("  Tavily: " + raw.length + " hasil, " + fresh.length + " segar");
+      allResults.push(...fresh);
     } catch (e) { console.log("Tavily error: " + e.message); }
   }
   if (allResults.length === 0) {
