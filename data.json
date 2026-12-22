@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:01:31.805Z",
+  "generatedAt": "2026-12-22T00:01:15.578Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -9352,6 +9352,23 @@
           "url": "https://ca.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5022385",
           "date": "2026-12-19",
           "fullContent": "At approximately 2:10 a.m. local time on December 19, 2026, two boxes suspended from balloons made contact with the tail section of a parked Ryanair aircraft at Kaunas Airport in Lithuania, prompting an immediate security response after officers observed the suspicious payload. The incident involved a Ryanair passenger jet positioned on the apron overnight, when the low-light hours typically see reduced surveillance staffing and fewer active operations, creating a window of opportunity for illicit activity. Officers on duty detected the unusual aerial objects and their attached cargo, identifying the delivery method as consistent with contraband smuggling via balloon-borne payloads — a technique increasingly observed along Europe's eastern periphery, where airborne drops are used to move cigarettes and other excisable goods across borders and into restricted areas. The two boxes made physical contact with the aircraft's tail, though the scale of damage and the exact contents of the payload were not immediately disclosed; the use of balloons to loft cargo suggests a low-cost, low-signature method capable of carrying modest weights, and the 2:10 a.m. timing points to deliberate exploitation of darkness and minimal ground activity. Airport security and law enforcement personnel responded to the scene, securing the payload and initiating an investigation, while Ryanair and Kaunas Airport authorities were expected to assess the aircraft for structural impact before returning it to service. For aviation security, the event underscores a growing threat vector: drone and balloon-based contraband delivery into airside zones, which bypasses perimeter fencing and traditional screening entirely. It highlights the need for enhanced nocturnal surveillance, radar and optical detection of low-altitude aerial objects, and coordinated intelligence-sharing on smuggling networks targeting European airports."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "briefing": "Global logistics and transport sectors face escalating ransomware and operational technology attacks, with aviation among the affected critical infrastructure domains. No fresh regulatory or screening-specific AVSEC directives surfaced in the latest search window.",
+      "items": [
+        {
+          "title": "Ransomware Escalation Disrupts Global Logistics Including Aviation",
+          "category": "Threat",
+          "region": "Global",
+          "severity": "High",
+          "summary": "Cyberattacks including ransomware, phishing and OT system breaches hit maritime, aviation, rail and road logistics operators in 2026, raising critical infrastructure resilience concerns.",
+          "source": "Transport and Logistics ME",
+          "url": "https://www.transportandlogisticsme.com/smart-technology-innovation/cyberattacks-disrupt-global-logistics-operations-in-2026-as-ransomware-threats-escalate",
+          "date": "2026-12-21",
+          "fullContent": "Throughout 2026, a sustained wave of cyberattacks—including ransomware deployments, targeted phishing campaigns, and breaches of operational technology (OT) systems—disrupted logistics operators across maritime, aviation, rail, and road transport, according to reporting by Transport and Logistics ME dated 21 December 2026. The incidents affected a broad spectrum of companies rather than a single victim, with the aviation sector impacted through ground handling, cargo operations, and third-party service providers whose connectivity to airline and airport systems creates cascading exposure. The year's timeline shows escalating frequency and sophistication, moving from initial phishing-driven access in early 2026 to disruptive ransomware events and OT intrusions in later months, indicating organized actors refining their tradecraft against logistics supply chains.\n\nThe scale of impact was sector-wide: ransomware encrypted business and logistics management systems, halting cargo processing and shipment tracking, while OT breaches raised concerns about potential manipulation of industrial control systems supporting transport operations. Phishing remained the primary initial access vector, with attackers leveraging credential theft and business email compromise to pivot into corporate networks. Ransomware operators demonstrated a preference for double-extortion tactics, exfiltrating data before encryption to pressure victims. Aviation-specific exposure centered on shared IT infrastructure and vendor dependencies, where a single compromised logistics provider could affect multiple carriers and airports simultaneously.\n\nOfficial responses included heightened advisories from national cybersecurity agencies and transport regulators, urging operators to segment OT from IT networks, enforce multi-factor authentication, and validate third-party security postures. Industry bodies called for mandatory incident reporting and coordinated resilience standards across critical transport infrastructure. For aviation security, the implications are significant: dependence on interconnected logistics vendors expands the attack surface beyond airline-controlled systems, requiring AVSEC programs to incorporate supply chain cyber risk assessment, vendor assurance regimes, and contingency planning for prolonged system outages. The 2026 escalation underscores that aviation resilience now depends as much on protecting interconnected logistics ecosystems as on securing airports and aircraft directly."
         }
       ]
     }
