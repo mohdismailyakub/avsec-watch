@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:01:35.442Z",
+  "generatedAt": "2026-12-24T09:01:28.168Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -9490,7 +9490,7 @@
     },
     {
       "date": "2026-12-24",
-      "briefing": "Holiday-period aviation security is dominated by regulatory and seasonal risk management rather than major incidents, with authorities issuing festive screening warnings on lithium batteries and standby rosters covering the Christmas-New Year window. Fresh 24 December material includes Hong Kong's updated security permit regulations and Philippine chart changes, while a new EASA safety-topic list signals the year-ahead policy agenda.",
+      "briefing": "Today's AVSEC picture is dominated by regulatory and resilience measures: the UK is extending counter-drone restricted airspace across 150+ defence sites effective 25 December, while Korean airport security subsidiaries move toward consolidation via a joint education and strategy forum. Holiday-period screening pressure is visible at US airports, and South Africa's CAASA has published its AVSEC standby roster for the year-end period.",
       "items": [
         {
           "title": "EASA publishes top 10 safety topics list",
@@ -9557,6 +9557,39 @@
           "url": "https://thenational.co.za/lifestyle/2026-12-23-the-christmas-gifts-that-could-get-you-stopped-at-airport-security/",
           "date": "2026-12-23",
           "fullContent": "On 23 December 2026, aviation authorities issued a public warning to festive-season travellers regarding lithium battery-powered gifts and power banks packed in checked baggage, citing safety gaps compounded by low passenger awareness. The advisory, reported by The National, targets the year-end holiday travel surge across Africa, when passenger volumes peak and gift-laden luggage frequently contains consumer electronics such as toys, e-cigarettes, and portable chargers. The timing—two days before Christmas—maximises reach during the busiest outbound travel window, though the warning follows a pattern of recurring seasonal advisories rather than a specific incident.\n\nThe core hazard is technical: lithium-ion cells in checked baggage are isolated from crew supervision in the cargo hold, where thermal runaway—triggered by internal short circuits, physical damage, or overheating—can produce fires exceeding 1,100°C that overwhelm aircraft suppression systems. Power banks are particularly concerning because their high energy density and ambiguous labelling often evade screening, and passengers frequently misunderstand that the prohibition applies to checked rather than carry-on baggage. The scale of exposure is significant given the volume of holiday electronics moving through African airports, where varying screening capabilities and inconsistent enforcement across jurisdictions widen the gap between regulation and compliance.\n\nThe official response emphasises passenger education, urging travellers to declare or repack battery-containing items into carry-on luggage, though the advisory relies on voluntary compliance rather than new enforcement measures. For aviation security, the development underscores a persistent vulnerability: regulatory frameworks exist, but effectiveness depends on public awareness and uniform screening. AVSEC stakeholders should anticipate elevated screening alerts and consider targeted messaging at check-in for the remainder of the festive period."
+        },
+        {
+          "title": "UK activates drone-restricted airspace at 150+ defence sites",
+          "category": "Regulatory",
+          "region": "Europe",
+          "severity": "High",
+          "summary": "Restricted airspace designations let site guards down drones without police support from 25 December, following high-profile incidents.",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/c39wwrknqlg8o",
+          "date": "2026-12-24",
+          "fullContent": "On December 24, 2026, the United Kingdom government activated permanent drone-restricted airspace across more than 150 critical defense sites nationwide, following a series of high-profile unauthorized incursions. Spearheaded by the Ministry of Defence in coordination with the Civil Aviation Authority, this regulatory shift empowers authorized site security personnel to directly intercept, disrupt, or force down rogue unmanned aerial vehicles (UAVs) without waiting for civil police support. The measures take formal effect on December 25, drastically altering the tactical response framework for military base protection. \n\nThe scale of the implementation underscores a rapidly escalating threat matrix surrounding sensitive government infrastructure. By decentralizing counter-UAV authority from civil law enforcement to immediate installation guards, the UK aims to eliminate critical response-time delays during hostile overflights. Technically, this involves deploying localized radio-frequency jamming, kinetic netting, and spoofing countermeasures directly within the newly designated Air Navigation Order restriction zones. While civil aviation authorities emphasize that legitimate commercial and recreational drone operators must strictly update their geofencing databases to avoid severe legal penalties, the primary operational impact falls on site defense. Official responses from defense officials highlight that these enhanced legal and operational authorities are a proportional response to foreign reconnaissance and domestic security breaches involving hobbyist and commercial hardware. For aviation security, this development establishes a vital precedent for critical infrastructure protection, bridging the gap between military defense and civilian airspace regulation by shifting counter-drone capabilities into the hands of frontline facility personnel."
+        },
+        {
+          "title": "Korean airport security subsidiaries hold joint forum amid unification plan",
+          "category": "Regulatory",
+          "region": "Asia-Pacific",
+          "severity": "Medium",
+          "summary": "Korea Airport Security and Incheon airport security held the 2026 Aviation Security Education Innovation forum on 23 December amid merger plans.",
+          "source": "MK",
+          "url": "https://www.mk.co.kr/en/business/12242286",
+          "date": "2026-12-24",
+          "fullContent": "On December 23, 2026, Korea Airport Security and Incheon Airport Security convened the joint 2026 Aviation Security Education Innovation forum, marking a critical milestone amid ongoing state-backed plans to unify the two entities into a single security subsidiary. The high-level gathering brought together key operational leadership, regulatory officials, and frontline security workforce representatives to harmonize training protocols ahead of the corporate merger. \n\nThe scale of this administrative integration encompasses the safeguarding of South Korea’s primary international gateway, Incheon International Airport, alongside multiple regional aviation hubs nationwide. The unification aims to standardize rigorous screening operations, streamline command structures, and optimize human resource allocation across the national aviation network. Technical discussions during the forum centered on modernizing curriculum frameworks, integrating advanced biometric screening technologies, and aligning threat-detection methodologies with evolving international civil aviation standards. \n\nOfficial representatives from both subsidiaries emphasized that the joint educational forum serves as a vital bridge to eliminate operational discrepancies and foster a unified corporate security culture prior to the formal consolidation. From an aviation security perspective, this structural harmonization is expected to significantly enhance regulatory compliance, mitigate insider threats, and bolster overall resilience against increasingly sophisticated transnational terrorism. By centralizing security education and operational oversight, South Korean aviation authorities anticipate a more agile, standardized defense posture capable of addressing dynamic vulnerabilities across the country's critical transport infrastructure."
+        },
+        {
+          "title": "Holiday rush brings long TSA lines at Austin airport",
+          "category": "Incident",
+          "region": "North America",
+          "severity": "Medium",
+          "summary": "Millions of Texas travellers face long TSA queues, bag-check waits and weather disruptions as holiday screening demand peaks.",
+          "source": "CBS Austin",
+          "url": "https://cbsaustin.com/news/local/holiday-rush-hits-austin-airport-wednesday-as-long-tsa-lines-and-delays-slow-travelers",
+          "date": "2026-12-24",
+          "fullContent": "On December 24, 2026, Austin-Bergstrom International Airport experienced severe operational strain characterized by exceptionally long Transportation Security Administration (TSA) queues and protracted bag-check wait times. This incident involved millions of Texas travellers departing during the peak Christmas holiday screening window, compounded by concurrent regional weather disruptions that significantly bottlenecked terminal passenger flow. The scale of the disruption affected thousands of departing passengers, resulting in missed flights, terminal congestion, and heightened anxiety across multiple airline check-in counters and security checkpoints. \n\nThe timeline of the incident concentrated heavily on the early morning and midday departure banks of December 24, a historically high-volume travel day that pushed airport infrastructure beyond nominal capacity. Technical factors contributing to the queues included the convergence of manual baggage screening protocols for oversized holiday items, high-throughput metal detector and Advanced Imaging Technology (AIT) saturation, and constrained queue-line architecture unable to dynamically adapt to sudden surges. \n\nIn response to the mounting congestion, airport authorities and TSA regional management deployed surge personnel, activated overflow screening lanes, and issued public advisories urging travellers to arrive up to three hours before domestic flights. The implications for aviation security highlight persistent systemic vulnerabilities in handling extreme seasonal volume spikes without degrading screening integrity. While security standards and 100 percent screening mandates were maintained, the incident underscores the critical need for predictive crowd-management technologies, enhanced queue analytics, and scalable staffing models to mitigate insider threat risks, passenger frustration, and potential physical security breaches during high-density operational crises."
         }
       ]
     }

@@ -2,15 +2,15 @@
   "categories": {
     "Incident": [
       {
-        "title": "Armed drones allegedly caused Serbia explosives plant blast",
+        "title": "Holiday rush brings long TSA lines at Austin airport",
         "category": "Incident",
-        "region": "Europe",
-        "severity": "High",
-        "summary": "Report says Russia-ordered armed drones struck Serbian explosives factory; Belgrade silent on cause, Moscow denies involvement.",
-        "source": "Euronews",
-        "url": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
-        "date": "2026-12-23",
-        "fullContent": "On 23 December 2026, Euronews reported allegations that armed drones struck an explosives manufacturing plant in Serbia, with the report attributing the order to Russia. The claim, which has not been independently verified, asserts that unmanned aerial systems delivered munitions onto the facility, triggering a blast at a site inherently vulnerable to secondary explosions given the presence of energetic materials. Belgrade has issued no substantive statement on the cause of the incident, maintaining silence on whether the damage resulted from a drone strike, an industrial accident, or another vector. Moscow has categorically denied any involvement, rejecting the allegation as unfounded. The timeline remains murky: the date of the reported strike, the sequence of detection and impact, and when the first casualty or damage assessments emerged have not been publicly established, and no credible damage figures, casualty counts, or production-loss estimates have been released. Technically, the report refers only to \"armed drones,\" without specifying platform class, munition type, range, launch location, or whether the systems employed precision-guided or improvised payloads; the absence of forensic detail makes independent attribution difficult. The implications for aviation security are significant. A state-ordered drone strike on a European industrial target would represent a serious escalation in unmanned-system warfare and would expose gaps in counter-UAS coverage around critical infrastructure, particularly facilities whose blast radius compounds the consequences of a single successful hit. It also underscores the attribution challenge facing AVSEC and intelligence bodies when official silence and outright denial leave the evidentiary record contested, and it raises questions about drone incursions into sovereign airspace that civil aviation regulators and security services would need to address through enhanced detection, reporting, and protective measures around sensitive sites."
+        "region": "North America",
+        "severity": "Medium",
+        "summary": "Millions of Texas travellers face long TSA queues, bag-check waits and weather disruptions as holiday screening demand peaks.",
+        "source": "CBS Austin",
+        "url": "https://cbsaustin.com/news/local/holiday-rush-hits-austin-airport-wednesday-as-long-tsa-lines-and-delays-slow-travelers",
+        "date": "2026-12-24",
+        "fullContent": "On December 24, 2026, Austin-Bergstrom International Airport experienced severe operational strain characterized by exceptionally long Transportation Security Administration (TSA) queues and protracted bag-check wait times. This incident involved millions of Texas travellers departing during the peak Christmas holiday screening window, compounded by concurrent regional weather disruptions that significantly bottlenecked terminal passenger flow. The scale of the disruption affected thousands of departing passengers, resulting in missed flights, terminal congestion, and heightened anxiety across multiple airline check-in counters and security checkpoints. \n\nThe timeline of the incident concentrated heavily on the early morning and midday departure banks of December 24, a historically high-volume travel day that pushed airport infrastructure beyond nominal capacity. Technical factors contributing to the queues included the convergence of manual baggage screening protocols for oversized holiday items, high-throughput metal detector and Advanced Imaging Technology (AIT) saturation, and constrained queue-line architecture unable to dynamically adapt to sudden surges. \n\nIn response to the mounting congestion, airport authorities and TSA regional management deployed surge personnel, activated overflow screening lanes, and issued public advisories urging travellers to arrive up to three hours before domestic flights. The implications for aviation security highlight persistent systemic vulnerabilities in handling extreme seasonal volume spikes without degrading screening integrity. While security standards and 100 percent screening mandates were maintained, the incident underscores the critical need for predictive crowd-management technologies, enhanced queue analytics, and scalable staffing models to mitigate insider threat risks, passenger frustration, and potential physical security breaches during high-density operational crises."
       }
     ],
     "Regulatory": [
@@ -97,7 +97,7 @@
       }
     ]
   },
-  "briefing": "Holiday-period aviation security is dominated by regulatory and seasonal risk management rather than major incidents, with authorities issuing festive screening warnings on lithium batteries and standby rosters covering the Christmas-New Year window. Fresh 24 December material includes Hong Kong's updated security permit regulations and Philippine chart changes, while a new EASA safety-topic list signals the year-ahead policy agenda.",
-  "generatedAt": "2026-12-24T00:02:26.421Z",
+  "briefing": "Today's AVSEC picture is dominated by regulatory and resilience measures: the UK is extending counter-drone restricted airspace across 150+ defence sites effective 25 December, while Korean airport security subsidiaries move toward consolidation via a joint education and strategy forum. Holiday-period screening pressure is visible at US airports, and South Africa's CAASA has published its AVSEC standby roster for the year-end period.",
+  "generatedAt": "2026-12-24T09:01:48.893Z",
   "lastProvider": "DeepSeek V4-Flash + Tavily"
 }
