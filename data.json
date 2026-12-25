@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:01:28.168Z",
+  "generatedAt": "2026-12-25T00:01:01.662Z",
   "note": "Seed backfill compiled from major public AVSEC events Jul 2025 - May 2026. Best-effort major-event reconstruction, thinner than the live daily pull. The daily Action accumulates fresh data from here.",
   "days": [
     {
@@ -9590,6 +9590,23 @@
           "url": "https://cbsaustin.com/news/local/holiday-rush-hits-austin-airport-wednesday-as-long-tsa-lines-and-delays-slow-travelers",
           "date": "2026-12-24",
           "fullContent": "On December 24, 2026, Austin-Bergstrom International Airport experienced severe operational strain characterized by exceptionally long Transportation Security Administration (TSA) queues and protracted bag-check wait times. This incident involved millions of Texas travellers departing during the peak Christmas holiday screening window, compounded by concurrent regional weather disruptions that significantly bottlenecked terminal passenger flow. The scale of the disruption affected thousands of departing passengers, resulting in missed flights, terminal congestion, and heightened anxiety across multiple airline check-in counters and security checkpoints. \n\nThe timeline of the incident concentrated heavily on the early morning and midday departure banks of December 24, a historically high-volume travel day that pushed airport infrastructure beyond nominal capacity. Technical factors contributing to the queues included the convergence of manual baggage screening protocols for oversized holiday items, high-throughput metal detector and Advanced Imaging Technology (AIT) saturation, and constrained queue-line architecture unable to dynamically adapt to sudden surges. \n\nIn response to the mounting congestion, airport authorities and TSA regional management deployed surge personnel, activated overflow screening lanes, and issued public advisories urging travellers to arrive up to three hours before domestic flights. The implications for aviation security highlight persistent systemic vulnerabilities in handling extreme seasonal volume spikes without degrading screening integrity. While security standards and 100 percent screening mandates were maintained, the incident underscores the critical need for predictive crowd-management technologies, enhanced queue analytics, and scalable staffing models to mitigate insider threat risks, passenger frustration, and potential physical security breaches during high-density operational crises."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "briefing": "The most significant recent AVSEC development is the UK's expansion of counter-drone restricted airspace across more than 150 defence sites, effective 24 December. Elsewhere, a federal lawsuit over the TSA-ICE passenger data-sharing arrangement and holiday-period regulatory notices dominate the remaining fresh developments.",
+      "items": [
+        {
+          "title": "Federal lawsuit challenges secret TSA-ICE passenger data-sharing deal",
+          "category": "Regulatory",
+          "region": "North America",
+          "severity": "Medium",
+          "summary": "Lawsuit filed 18 December over May 2025 TSA-ICE memorandum covering 31,000 travellers for immigration enforcement; protests at San Francisco airport.",
+          "source": "Gadget Review",
+          "url": "https://www.gadgetreview.com/ices-secret-tsa-data-sharing-deal-sparks-surge-in-airport-arrests-across-america",
+          "date": "2026-12-24",
+          "fullContent": "On December 18, 2026, a federal lawsuit was filed challenging a covert data-sharing agreement between the Transportation Security Administration and Immigration and Customs Enforcement. The legal action, which triggered public protests at San Francisco International Airport, targets a memorandum of understanding established in May 2025. This arrangement enabled the transfer of sensitive passenger data, directly impacting approximately 31,000 travelers whose information was funneled from aviation security databases into immigration enforcement channels. \n\nThe integration of these systems relies on backend data-matching architecture that cross-references Secure Flight passenger manifests and biometric verification pools with immigration enforcement watchlists. This technical integration blurs the traditional operational firewall separating civil aviation security screening from civil immigration enforcement. Civil liberties organizations spearheading the lawsuit argue that repurposing aviation security infrastructure for immigration policing undermines public trust in the screening process and exceeds statutory authorities granted to the TSA. \n\nGovernment defenders maintain that inter-agency data sharing enhances national security and border integrity by identifying individuals of interest across overlapping regulatory domains. However, the lack of transparency surrounding the May 2025 memorandum has drawn severe congressional scrutiny and legal challenges regarding Fourth Amendment protections. \n\nFor the aviation security sector, this development carries profound implications. Utilizing passenger processing systems for non-security-related enforcement initiatives risks alienating privacy-conscious travelers and minority communities, potentially degrading voluntary cooperation with airport security protocols. Furthermore, if the federal court halts the data-sharing arrangement, the TSA may be forced to architect strict technical firewalls to ensure that passenger data collected for aviation safety and security screening is legally restricted from secondary domestic law enforcement uses, fundamentally redefining the boundaries of inter-agency intelligence collaboration within the United States transportation network."
         }
       ]
     }
