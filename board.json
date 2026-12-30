@@ -2,15 +2,26 @@
   "categories": {
     "Incident": [
       {
-        "title": "Airlines cancel flights as US attacks Cuba",
+        "title": "TSA publishes 2026 top 10 unusual airport seizures",
         "category": "Incident",
-        "region": "Latin America",
-        "severity": "High",
-        "summary": "FAA bars US carriers from Havana airspace while Europe advises avoidance through 4 January; American Airlines cancels 24 US-Cuba flights.",
-        "source": "FlightGlobal",
-        "url": "https://www.flightglobal.com/airlines/2026/12/airlines-cancel-flights-as-us-attacks-cuba/",
+        "region": "North America",
+        "severity": "Medium",
+        "summary": "TSA annual ranking covers live snakes, historical artillery, concealed weapons and explosives intercepted at checkpoints during 2026.",
+        "source": "cwibc.co.id",
+        "url": "https://cwibc.co.id/en/tsa-unusual-security-seizures-2026",
+        "date": "2026-12-30",
+        "fullContent": "The Transportation Security Administration published its annual top 10 list of unusual airport checkpoint seizures on December 30, 2026, capping a calendar year in which officers intercepted live snakes, historical artillery pieces, concealed weapons, and explosives at screening lanes across the United States. The ranking, compiled from incident reports filed throughout 2026, highlights the continued variety of prohibited items that passengers attempt to carry through security. Incidents spanned the full year and multiple airports, with each entry representing a discrete interception rather than a single coordinated event. The list includes live snakes concealed in carry-on baggage, antique artillery rounds that retained explosive potential, firearms and edged weapons hidden through concealment methods, and explosive materials detected before boarding. While the TSA did not disclose total checkpoint screening figures in the release, the annual compilation covers the roughly 800 million passengers screened nationwide each year, underscoring the rarity of such items relative to overall volume. Technically, the interceptions relied on a layered screening approach combining X-ray imaging, computed tomography scanners, explosive trace detection, and physical search, with live animals typically flagged through anomalous X-ray signatures and behavioral indicators, and historical ordnance identified by density and shape characteristics. TSA officials responded by emphasizing that novelty does not diminish risk, noting that live animals pose containment and welfare hazards in aircraft cabins and that antique munitions can remain live and unstable. For aviation security, the briefing underscores the persistent challenge of insider-free but passenger-driven threat vectors, the value of screener vigilance against unusual concealment techniques, and the need for continued public awareness campaigns to reduce prohibited-item carriage at checkpoints."
+      },
+      {
+        "title": "Five airline crew flagged in surprise airport drug screening",
+        "category": "Incident",
+        "region": "North America",
+        "severity": "Medium",
+        "summary": "Five crew members flagged in unannounced drug tests; Portland TSA seizure of about 28 pounds of suspected marijuana prompts insider-threat discussion.",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/travel/5-airline-crew-members-flagged-surprise-airport-drug-screening",
         "date": "2026-12-29",
-        "fullContent": "On 29 December 2026, the Federal Aviation Administration (FAA) barred United States air carriers from operating within Havana airspace following military strikes launched by the United States against Cuba. In response to the escalating regional crisis, European aviation authorities issued parallel advisories urging airlines to avoid Cuban airspace through 4 January. The operational disruption immediately affected major commercial operators, most notably American Airlines, which cancelled 24 scheduled flights between the United States and Cuba. \n\nThe incident represents a significant kinetic spillover into civil aviation operations, threatening aircraft safety due to the potential activation of air defense systems and collateral hazards associated with active hostilities. The FAA’s emergency prohibition underscores the immediate regulatory mechanism used to protect commercial traffic from geopolitical flashpoints. The resulting flight suspensions highlight the vulnerability of Caribbean air corridors during sudden interstate conflicts and demonstrate how swiftly national aviation authorities will restrict airspace when military engagements directly jeopardize civil flight safety."
+        "fullContent": "On 29 December 2026, five airline crew members were flagged during unannounced drug screening at a North American airport, an incident that coincided with a Portland TSA seizure of approximately 28 pounds of suspected marijuana and has renewed discussion of insider-threat vulnerabilities in aviation. The crew members, whose identities, employer, and screening results have not been publicly released, were reportedly identified through random or surprise testing rather than targeted intelligence, underscoring the role of unpredictable screening in detecting personnel who may attempt to exploit credentialed access. The Portland seizure represents a significant quantity for a single interception and, according to the reporting, prompted discussion about how controlled substances might move through screened environments with insider assistance. The timeline indicates both events surfaced within the same reporting cycle, though investigators have not publicly established a link between the flagged crew and the seized material. Scale and impact remain bounded at this stage: five personnel flagged and roughly 28 pounds of suspected contraband intercepted, with no reported flight disruptions, arrests, or charges confirmed in the summary. Technically, the case highlights the interplay between random workforce testing, TSA checkpoint screening, and insider-threat detection programs that rely on behavioral indicators, access-control auditing, and tip reporting. Official response has been limited to confirmation of the screening and seizure; regulators and carriers have not detailed follow-up actions, though standard practice would include credential review, possible suspension pending investigation, and referral to law enforcement where warranted. For aviation security, the development reinforces that perimeter and checkpoint measures alone cannot address risks originating from badged personnel; sustained random testing, robust insider-threat reporting cultures, and cross-agency information sharing between TSA, carriers, and local police remain essential layers of defense."
       }
     ],
     "Regulatory": [
@@ -75,7 +86,7 @@
       }
     ]
   },
-  "briefing": "Today's AVSEC picture is dominated by the fallout from US military strikes on Havana, which triggered Cuban airspace closure, FAA/EASA advisories and airline cancellations, alongside renewed drone-threat warnings for Florida. Other notable developments include a fighter-jet escort of an Air France flight to Miami after a security incident, a fatal Nigerian ERJ-145 crash, and a jet bridge collapse at Boston Logan.",
-  "generatedAt": "2026-12-29T09:03:03.244Z",
+  "briefing": "Civil aviation is contending with a major Latin America disruption after U.S. military strikes on Cuba triggered airspace closures, FAA/EASA directives, and carrier cancellations. U.S. authorities also released year-end screening and insider-threat statistics, underscoring persistent contraband and crew-related security concerns.",
+  "generatedAt": "2026-12-30T00:01:56.247Z",
   "lastProvider": "DeepSeek V4-Flash + Tavily"
 }
